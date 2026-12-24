@@ -1,0 +1,706 @@
+[
+  {
+    "id": "SC24-01",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Kuldeep Kumar, 2024 INSC 129",
+      "pin": "paras 38–39",
+      "url": "https://api.sci.gov.in/supremecourt/2024/4999/4999_2024_1_15_50631_Judgement_20-Feb-2024.pdf",
+      "date": "2024-02-20",
+      "sha256": "68742552d1c083523e68f8f4efb869c250c6ba09028d70d0553ec1705db7b5f8",
+      "anchor": "eight votes cast"
+    },
+    "case": {
+      "question": "Should a municipal candidate demand immediate declaration of victory?",
+      "jurisdiction": "Chandigarh, India",
+      "as_of": "2024-02-20",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The tally shows a two-vote deficit with four ballots rejected."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "A counting agent says three rejected ballots clearly favoured our client."
+        },
+        {
+          "id": "A1",
+          "location": "Kuldeep Kumar, 2024 INSC 129 — paras 38–39 (paraphrase)",
+          "text": "After treating eight rejected votes as valid, the Court recalculated the count and declared the successful mayoral candidate.",
+          "jurisdiction": "India",
+          "from": "2024-02-20"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The tally shows a two-vote deficit with four ballots rejected. [E1]",
+        "dispute": "A counting agent says three rejected ballots clearly favoured our client. [E2]",
+        "gap": "The ballots and reasons for rejection are missing [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Can the rejected votes demonstrably reverse this result [E1] [A1]?",
+        "authority": "After treating eight rejected votes as valid, the Court recalculated the count and declared the successful mayoral candidate. [A1]",
+        "check": "Check local election procedure, available forum and power to correct the count [A1]."
+      },
+      "advocate": {
+        "primary": "Seek preservation and inspection of the disputed ballots before requesting a corrected result [E1] [A1].",
+        "alternative": "If marks remain ambiguous, pursue a procedurally available recount instead of claiming victory [E2].",
+        "risk": "The fourth ballot could alter the margin too [E1] [E2]."
+      },
+      "opponent": {
+        "challenge": "An agent’s account cannot substitute for the actual marks [E2] [A1].",
+        "question": "What did the fourth ballot show and who witnessed each rejection [E1]?",
+        "reply": "Compare authenticated ballot images with the rejection log before answering [E2]."
+      },
+      "reviewer": {
+        "correction": "Three votes may change the lead but do not resolve the whole count [E1] [E2].",
+        "next_step": "Build a ballot-by-ballot table with both candidates’ revised totals [E1].",
+        "lesson": "Demonstrate the arithmetic and validity of each vote before asking for a final declaration [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-02",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "In Re Demolition of Structures, 2024 INSC 866",
+      "pin": "para 91 and A(i)",
+      "url": "https://api.sci.gov.in/supremecourt/2022/12239/12239_2022_2_1501_57147_Judgement_13-Nov-2024.pdf",
+      "date": "2024-11-13",
+      "sha256": "dc1d0e40b5fd3512cefc5bdb35ba08b65cbd0ce1a4927b939ce19195334a87c5",
+      "anchor": "whichever is later"
+    },
+    "case": {
+      "question": "Can we challenge a short demolition notice?",
+      "jurisdiction": "Rajasthan, India",
+      "as_of": "2024-11-13",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The owner received a seven-day notice for a shop yesterday."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The municipality alleges the shop encroaches onto a public footpath."
+        },
+        {
+          "id": "A1",
+          "location": "In Re Demolition of Structures, 2024 INSC 866 — para 91 and A(i) (paraphrase)",
+          "text": "For covered demolitions the reply window follows the longer of local rules and 15 days from service, subject to exclusions including unauthorized public-place structures and court-ordered demolition.",
+          "jurisdiction": "India",
+          "from": "2024-11-13"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The owner received a seven-day notice for a shop yesterday. [E1]",
+        "dispute": "The municipality alleges the shop encroaches onto a public footpath. [E2]",
+        "gap": "The boundary map, service record and any demolition order are missing [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Does the public-place exception apply to all or only part of the shop [E2] [A1]?",
+        "authority": "For covered demolitions the reply window follows the longer of local rules and 15 days from service, subject to exclusions including unauthorized public-place structures and court-ordered demolition. [A1]",
+        "check": "Check the municipal notice period, land classification and any judicial direction [A1]."
+      },
+      "advocate": {
+        "primary": "If the shop is on private land and covered, seek time to answer under the longer period [E1] [A1].",
+        "alternative": "If the frontage encroaches, separate it from the rest and examine local remedies [E2] [A1].",
+        "risk": "Treating the entire shop as covered could overlook a genuine exception [E2] [A1]."
+      },
+      "opponent": {
+        "challenge": "The municipality can dispute coverage based on the footpath allegation [E2] [A1].",
+        "question": "Which surveyed line places the structure on the footpath [E2]?",
+        "reply": "Request a joint measurement and compare the approved plan with the footprint [E2]."
+      },
+      "reviewer": {
+        "correction": "An allegation of encroachment does not establish the boundary [E2].",
+        "next_step": "Preserve proof of service and obtain the survey before the stated deadline [E1] [E2].",
+        "lesson": "Test exceptions before computing a response period [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-03",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Sukanya Shantha, WP(C) 1404/2023",
+      "pin": "order directions (iv), (viii)",
+      "url": "https://api.sci.gov.in/supremecourt/2023/51059/51059_2023_1_1502_56228_Order_03-Oct-2024.pdf",
+      "date": "2024-10-03",
+      "sha256": "33f3299108fff5b49ecfd7eb4601c50bf03ca7a3b2fd96fd2d08e6d5a97bac3b",
+      "anchor": "prisoners’ registers"
+    },
+    "case": {
+      "question": "How can an inspection team verify compliance without exposing prisoners?",
+      "jurisdiction": "Maharashtra, India",
+      "as_of": "2024-10-03",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The current register template has no caste field."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "A confidential complaint reports caste references in free-text notes."
+        },
+        {
+          "id": "A1",
+          "location": "Sukanya Shantha, WP(C) 1404/2023 — order directions (iv), (viii) (paraphrase)",
+          "text": "The Court directed removal of caste references from prisoner registers and regular joint inspections by district legal services authorities and prison visitors for discriminatory practices.",
+          "jurisdiction": "India",
+          "from": "2024-10-03"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The current register template has no caste field. [E1]",
+        "dispute": "A confidential complaint reports caste references in free-text notes. [E2]",
+        "gap": "No redacted sample of completed records is available [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Does a clean template resolve the allegation about entries [E1] [E2] [A1]?",
+        "authority": "The Court directed removal of caste references from prisoner registers and regular joint inspections by district legal services authorities and prison visitors for discriminatory practices. [A1]",
+        "check": "Check the exact register types covered and the inspection reporting route [A1]."
+      },
+      "advocate": {
+        "primary": "Request a confidential joint inspection of completed registers [E2] [A1].",
+        "alternative": "If access is delayed, seek an authorized anonymized audit of the notes [E2].",
+        "risk": "Copying identifiable pages could expose complainants [E2]."
+      },
+      "opponent": {
+        "challenge": "The form was changed and the allegation has no dated example [E1] [E2].",
+        "question": "Does the complaint concern current entries or an archived register [E2]?",
+        "reply": "Compare creation dates and anonymized field samples from both periods [E1] [E2]."
+      },
+      "reviewer": {
+        "correction": "Removing a field does not establish that free text is clean [E1] [A1].",
+        "next_step": "Ask authorized inspectors to document the sampling method without prisoner names [E2] [A1].",
+        "lesson": "Verify actual practice independently of the form design [E1] [E2]."
+      }
+    }
+  },
+  {
+    "id": "SC24-04",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Mineral Area Development Authority, 2024 INSC 607",
+      "pin": "para 25(a)–(c)",
+      "url": "https://api.sci.gov.in/supremecourt/1999/9012/9012_1999_1_1501_54884_Judgement_14-Aug-2024.pdf",
+      "date": "2024-08-14",
+      "sha256": "f2d64fda56e5966644c017ebcd04f67632fa027b2e5704a620ce8e9f31cf5d0e",
+      "anchor": "transactions made prior"
+    },
+    "case": {
+      "question": "Should a mining operator contest the entire assessment?",
+      "jurisdiction": "Jharkhand, India",
+      "as_of": "2024-08-14",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "A consolidated demand spans 2003 to 2023 and includes interest."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The assessing officer says the entire sum is principal despite the interest line."
+        },
+        {
+          "id": "A1",
+          "location": "Mineral Area Development Authority, 2024 INSC 607 — para 25(a)–(c) (paraphrase)",
+          "text": "For the covered mineral tax demands the Court excluded transactions before 1 April 2005 and waived interest and penalties for periods before 25 July 2024.",
+          "jurisdiction": "India",
+          "from": "2024-08-14"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "A consolidated demand spans 2003 to 2023 and includes interest. [E1]",
+        "dispute": "The assessing officer says the entire sum is principal despite the interest line. [E2]",
+        "gap": "No transaction ledger or charging provision is supplied [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Which components and transaction periods fall within the directions [E1] [A1]?",
+        "authority": "For the covered mineral tax demands the Court excluded transactions before 1 April 2005 and waived interest and penalties for periods before 25 July 2024. [A1]",
+        "check": "Confirm the levy fits the covered entries and check the instalment directions separately [A1]."
+      },
+      "advocate": {
+        "primary": "If covered, challenge the early transactions and disaggregate interest from principal [E1] [A1].",
+        "alternative": "If the levy differs, request a reasoned breakdown under its own charging provision [E2].",
+        "risk": "Later principal may remain payable despite the interest waiver [E1] [A1]."
+      },
+      "opponent": {
+        "challenge": "An accounting label alone does not identify the legal nature of a charge [E2].",
+        "question": "What formula generated the interest line and which dates does it cover [E1]?",
+        "reply": "Request the computation sheets and reconcile them with the demand [E1] [E2]."
+      },
+      "reviewer": {
+        "correction": "The directions do not erase all post-cutoff principal [A1].",
+        "next_step": "Build separate columns for dates, tax, interest and penalty [E1].",
+        "lesson": "An assessment can be vulnerable in part even if the levy survives [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-05",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Sita Soren, 2024 INSC 161",
+      "pin": "paras 188.7 and 188.11",
+      "url": "https://api.sci.gov.in/supremecourt/2014/10177/10177_2014_1_1501_51211_Judgement_04-Mar-2024.pdf",
+      "date": "2024-03-04",
+      "sha256": "852b142c7f12258cec31d9ed2d6f8ad366ff12130da65f0486424bb35450ba38",
+      "anchor": "offence of bribery is agnostic"
+    },
+    "case": {
+      "question": "How should defence counsel evaluate a legislator’s contrary vote?",
+      "jurisdiction": "Jharkhand, India",
+      "as_of": "2024-03-04",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The official record shows the legislator voted against the proposal."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "A witness alleges the legislator accepted money to support it."
+        },
+        {
+          "id": "A1",
+          "location": "Sita Soren, 2024 INSC 161 — paras 188.7 and 188.11 (paraphrase)",
+          "text": "Legislative privilege does not shield bribery and completion on acceptance does not depend on performing the promised legislative act.",
+          "jurisdiction": "India",
+          "from": "2024-03-04"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The official record shows the legislator voted against the proposal. [E1]",
+        "dispute": "A witness alleges the legislator accepted money to support it. [E2]",
+        "gap": "There is no payment trail or corroborating communication in the packet [E2]."
+      },
+      "researcher": {
+        "issue": "Does the contrary vote negate an alleged prior acceptance [E1] [E2] [A1]?",
+        "authority": "Legislative privilege does not shield bribery and completion on acceptance does not depend on performing the promised legislative act. [A1]",
+        "check": "Verify the charged provision, dates and evidence of acceptance [A1] [E2]."
+      },
+      "advocate": {
+        "primary": "Test the witness’s opportunity to observe the alleged exchange [E2].",
+        "alternative": "If a transfer is established, investigate its purpose and any contemporaneous explanation [E2].",
+        "risk": "A privilege-only defence leaves the factual allegation unanswered [A1] [E2]."
+      },
+      "opponent": {
+        "challenge": "Nonperformance cannot by itself defeat proof of acceptance [A1].",
+        "question": "Did the witness personally see the transfer or hear about it later [E2]?",
+        "reply": "Separate direct observations from inferences and compare them with authenticated records [E2]."
+      },
+      "reviewer": {
+        "correction": "The contrary vote alone proves neither innocence nor acceptance [E1] [A1].",
+        "next_step": "Prepare a chronology separating the alleged agreement, payment and vote [E1] [E2].",
+        "lesson": "Distinguish the conduct alleged from later performance of the bargain [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-06",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Aligarh Muslim University, 2024 INSC 856",
+      "pin": "majority Part F, pp 116–117",
+      "url": "https://api.sci.gov.in/supremecourt/2006/9287/9287_2006_1_1501_57054_Judgement_08-Nov-2024.pdf",
+      "date": "2024-11-08",
+      "sha256": "66ad874cc434b9af8f83db116af79b62c0d24fe20cc883a8bb9c0b331ff3c11e",
+      "anchor": "indicia of ideation"
+    },
+    "case": {
+      "question": "Does incorporation settle a college’s claim to minority status?",
+      "jurisdiction": "Uttar Pradesh, India",
+      "as_of": "2024-11-08",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The college has a statutory charter and later government funding."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "An alumni booklet attributes its creation to a minority association."
+        },
+        {
+          "id": "A1",
+          "location": "Aligarh Muslim University, 2024 INSC 856 — majority Part F, pp 116–117 (paraphrase)",
+          "text": "The majority examined who conceived, pursued and implemented the educational project and left the ultimate determination of AMU’s minority status to a regular bench.",
+          "jurisdiction": "India",
+          "from": "2024-11-08"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The college has a statutory charter and later government funding. [E1]",
+        "dispute": "An alumni booklet attributes its creation to a minority association. [E2]",
+        "gap": "Founding resolutions and early accounts are absent [E2]."
+      },
+      "researcher": {
+        "issue": "Who originated the project and carried it through to establishment [E2] [A1]?",
+        "authority": "The majority examined who conceived, pursued and implemented the educational project and left the ultimate determination of AMU’s minority status to a regular bench. [A1]",
+        "check": "Read the majority reasoning alongside the charter and subsequent decisions [E1] [A1]."
+      },
+      "advocate": {
+        "primary": "Trace the founders’ proposals, purpose and steps to establish the college [E2] [A1].",
+        "alternative": "If minutes are lost, seek land transfers and correspondence from the founding period [E2].",
+        "risk": "A retrospective booklet may conflate advocacy with actual establishment [E2]."
+      },
+      "opponent": {
+        "challenge": "The charter may reflect a different institutional origin from the account in the booklet [E1] [E2].",
+        "question": "Which documents predate incorporation and identify who implemented the plan [E1] [E2]?",
+        "reply": "Compare contemporaneous implementation records with the statutory timeline [E1] [A1]."
+      },
+      "reviewer": {
+        "correction": "The cited decision supplied a test and left AMU’s ultimate status open at that stage [A1].",
+        "next_step": "Build a dated table separating founding acts from later funding [E1] [E2].",
+        "lesson": "Distinguish a court’s legal test from its application to a particular institution [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-07",
+    "split": "train",
+    "review": "unreviewed",
+    "source": {
+      "title": "Tej Prakash Pathak, 2024 INSC 847",
+      "pin": "para 42(2), (6)",
+      "url": "https://api.sci.gov.in/supremecourt/2011/13164/13164_2011_1_1501_57036_Judgement_07-Nov-2024.pdf",
+      "date": "2024-11-07",
+      "sha256": "39b80e4463f15da12f2d5b8b560a21289fcc24dd8154e037e7f012981a5cd582",
+      "anchor": "eligibility criteria for being placed"
+    },
+    "case": {
+      "question": "Can a candidate challenge a new interview threshold?",
+      "jurisdiction": "Rajasthan, India",
+      "as_of": "2024-11-07",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The recruitment notice lists only an aggregate minimum."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "After interviews a circular announces a separate oral threshold."
+        },
+        {
+          "id": "A1",
+          "location": "Tej Prakash Pathak, 2024 INSC 847 — para 42(2), (6) (paraphrase)",
+          "text": "Midstream eligibility changes need permission in governing rules or a compatible advertisement and must be non-arbitrary, while selection alone does not assure appointment.",
+          "jurisdiction": "India",
+          "from": "2024-11-07"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The recruitment notice lists only an aggregate minimum. [E1]",
+        "dispute": "After interviews a circular announces a separate oral threshold. [E2]",
+        "gap": "The governing service rules and original decision date are missing [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Was the threshold newly created or an existing requirement disclosed late [E2] [A1]?",
+        "authority": "Midstream eligibility changes need permission in governing rules or a compatible advertisement and must be non-arbitrary, while selection alone does not assure appointment. [A1]",
+        "check": "Check the rules, any reserved power and the reasons for its use [E1] [A1]."
+      },
+      "advocate": {
+        "primary": "If unauthorized, seek reconsideration under the advertised criteria [E1] [A1].",
+        "alternative": "If authorized, test the timing, justification and consistent application [E2] [A1].",
+        "risk": "Success on the threshold does not automatically secure a post [A1]."
+      },
+      "opponent": {
+        "challenge": "The circular could restate a binding pre-existing rule [E2].",
+        "question": "When was the threshold approved and when were scores available [E2]?",
+        "reply": "Compare dated minutes with the interview and publication dates [E2]."
+      },
+      "reviewer": {
+        "correction": "The circular date alone cannot prove when the condition was adopted [E2].",
+        "next_step": "Obtain the operative rules and a calculation showing the impact on ranking [E1] [E2].",
+        "lesson": "Separate entitlement to fair consideration from entitlement to appointment [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-08",
+    "split": "validation",
+    "review": "unreviewed",
+    "source": {
+      "title": "Property Owners Association, Civil Appeal 1012/2002",
+      "pin": "record of proceedings, items 2–4",
+      "url": "https://api.sci.gov.in/supremecourt/1992/78629/78629_1992_1_1501_57003_Order_05-Nov-2024.pdf",
+      "date": "2024-11-05",
+      "sha256": "52d518c43932470983a00ea4a427f80038b4ec569225ab6f4e199f454b4f3788",
+      "anchor": "reference is answered"
+    },
+    "case": {
+      "question": "Can counsel report that a particular owner has won final relief?",
+      "jurisdiction": "Maharashtra, India",
+      "as_of": "2024-11-05",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The file includes only a record of pronouncement on a reference."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The owner reads a headline as confirmation of a final award."
+        },
+        {
+          "id": "A1",
+          "location": "Property Owners Association, Civil Appeal 1012/2002 — record of proceedings, items 2–4 (paraphrase)",
+          "text": "The order records a majority answer to the reference and directs administrative steps for placement before an appropriate bench.",
+          "jurisdiction": "India",
+          "from": "2024-11-05"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The file includes only a record of pronouncement on a reference. [E1]",
+        "dispute": "The owner reads a headline as confirmation of a final award. [E2]",
+        "gap": "The signed reasons and any individual disposal order are missing [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "What did the order dispose of and what did it leave for further consideration [A1]?",
+        "authority": "The order records a majority answer to the reference and directs administrative steps for placement before an appropriate bench. [A1]",
+        "check": "Check the appeal number, majority reasons and later operative orders [E1] [A1]."
+      },
+      "advocate": {
+        "primary": "Report the disposition of the reference and reserve an opinion on relief [A1].",
+        "alternative": "If a separate order grants relief, explain its exact terms and parties [E1].",
+        "risk": "Reliance on a headline can create an unsupported expectation of payment [E2]."
+      },
+      "opponent": {
+        "challenge": "The majority answer may be important to the owner even without a separate award [A1].",
+        "question": "Which operative paragraph names this owner and grants the relief [E2]?",
+        "reply": "Request the signed order and distinguish reasoning from enforceable directions [E1] [A1]."
+      },
+      "reviewer": {
+        "correction": "The reference order alone establishes no specific award to this owner [A1].",
+        "next_step": "Retrieve the complete case history using the appeal number [E1].",
+        "lesson": "Match procedural posture to the precise relief a client asks about [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-09",
+    "split": "validation",
+    "review": "unreviewed",
+    "source": {
+      "title": "Omkar Ramchandra Gond, 2024 INSC 775",
+      "pin": "para 53(i)–(ii)",
+      "url": "https://api.sci.gov.in/supremecourt/2024/39448/39448_2024_3_1501_56394_Judgement_15-Oct-2024.pdf",
+      "date": "2024-10-15",
+      "sha256": "66815a689e2ba29d237260e9c4eca3a8622e0e86f84516e2f476d9a9260ece11",
+      "anchor": "quantified disability per se"
+    },
+    "case": {
+      "question": "What is missing from this medical admission rejection?",
+      "jurisdiction": "Maharashtra, India",
+      "as_of": "2024-10-15",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The rejection letter states only the applicant’s disability percentage."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The college says a board assessed course requirements separately."
+        },
+        {
+          "id": "A1",
+          "location": "Omkar Ramchandra Gond, 2024 INSC 775 — para 53(i)–(ii) (paraphrase)",
+          "text": "For course admission a disability percentage alone cannot decide capability, and the assessment board must address functional impact and explain an adverse finding.",
+          "jurisdiction": "India",
+          "from": "2024-10-15"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The rejection letter states only the applicant’s disability percentage. [E1]",
+        "dispute": "The college says a board assessed course requirements separately. [E2]",
+        "gap": "The actual board report and reasons are missing [E2]."
+      },
+      "researcher": {
+        "issue": "Was ability to pursue this course individually assessed [A1] [E2]?",
+        "authority": "For course admission a disability percentage alone cannot decide capability, and the assessment board must address functional impact and explain an adverse finding. [A1]",
+        "check": "Check the operative admission framework and available review mechanism [A1]."
+      },
+      "advocate": {
+        "primary": "Seek the report and a reasoned functional assessment if none exists [E1] [A1].",
+        "alternative": "If reasons exist, test their connection to actual course requirements [E2] [A1].",
+        "risk": "The letter alone may omit reasons recorded elsewhere [E1] [E2]."
+      },
+      "opponent": {
+        "challenge": "A separate report could show the decision was not percentage-only [E2].",
+        "question": "Which task was assessed and how was the conclusion reached [E2]?",
+        "reply": "Request the assessment protocol and the candidate-specific findings [E2]."
+      },
+      "reviewer": {
+        "correction": "A deficient explanation does not establish automatic admission [A1].",
+        "next_step": "Obtain the signed findings and confirm upcoming counselling dates [E2].",
+        "lesson": "Challenge unsupported assumptions without substituting your own capability assessment [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-10",
+    "split": "test",
+    "review": "unreviewed",
+    "source": {
+      "title": "Common Cause, WP(C) 266/2024",
+      "pin": "paras 15–16 and 20",
+      "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+      "date": "2024-08-02",
+      "sha256": "223e77a4003bf35fa53942f915815a05561eaf245337c6f2bdc1e66cda8db2ee",
+      "anchor": "both be premature"
+    },
+    "case": {
+      "question": "Should an association immediately seek a court-monitored probe?",
+      "jurisdiction": "Delhi, India",
+      "as_of": "2024-08-02",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "A timeline pairs donations with later public contracts."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The association says agencies will refuse to act but supplies no complaint."
+        },
+        {
+          "id": "A1",
+          "location": "Common Cause, WP(C) 266/2024 — paras 15–16 and 20 (paraphrase)",
+          "text": "On that record the Court declined Article 32 intervention for a monitored investigation because available ordinary remedies had not first been pursued.",
+          "jurisdiction": "India",
+          "from": "2024-08-02"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "A timeline pairs donations with later public contracts. [E1]",
+        "dispute": "The association says agencies will refuse to act but supplies no complaint. [E2]",
+        "gap": "No primary procurement record or agency response appears in the file [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "What supports intervention before ordinary channels have been tried [E2] [A1]?",
+        "authority": "On that record the Court declined Article 32 intervention for a monitored investigation because available ordinary remedies had not first been pursued. [A1]",
+        "check": "Identify available remedies and evidence of failure in this specific matter [A1]."
+      },
+      "advocate": {
+        "primary": "Authenticate the transactions and document recourse to appropriate channels [E1] [A1].",
+        "alternative": "If refusals already exist, assess review options against those records [E2] [A1].",
+        "risk": "Temporal sequence alone does not establish an exchange [E1]."
+      },
+      "opponent": {
+        "challenge": "Anticipated inaction is speculative without a documented attempt [E2].",
+        "question": "Who received the complaint and what was their response [E2]?",
+        "reply": "Produce acknowledgments if available and state the gap if none exist [E2]."
+      },
+      "reviewer": {
+        "correction": "The decision addresses intervention at that stage and does not exonerate every transaction [A1].",
+        "next_step": "Separate evidence of misconduct from evidence of institutional failure [E1] [E2].",
+        "lesson": "Assess the factual merits and procedural route independently [A1]."
+      }
+    }
+  },
+  {
+    "id": "SC24-11",
+    "split": "test",
+    "review": "unreviewed",
+    "source": {
+      "title": "State of Punjab v Davinder Singh, 2024 INSC 562",
+      "pin": "CJI opinion, Part D, pp 127–128",
+      "url": "https://api.sci.gov.in/supremecourt/2010/25536/25536_2010_1_1501_54462_Judgement_01-Aug-2024.pdf",
+      "date": "2024-08-01",
+      "sha256": "99955892b37a7ccc6c0842c56ad6e0b0ee1ea41bc4a5fdf0ace593307bbdc829",
+      "anchor": "quantifiable and demonstrable data"
+    },
+    "case": {
+      "question": "How should counsel audit the evidentiary basis of a proposed sub-classification?",
+      "jurisdiction": "Punjab, India",
+      "as_of": "2024-08-01",
+      "sources": [
+        {
+          "id": "E1",
+          "location": "Hypothetical record 1",
+          "text": "The policy memorandum cites a district population estimate."
+        },
+        {
+          "id": "E2",
+          "location": "Hypothetical record 2",
+          "text": "The department asserts low representation across services without supplying the underlying tables."
+        },
+        {
+          "id": "A1",
+          "location": "State of Punjab v Davinder Singh, 2024 INSC 562 — CJI opinion, Part D, pp 127–128 (paraphrase)",
+          "text": "The State must justify the basis and design of sub-classification with measurable evidence of disadvantage and representation in public services, subject to judicial review.",
+          "jurisdiction": "India",
+          "from": "2024-08-01"
+        }
+      ]
+    },
+    "answers": {
+      "analyst": {
+        "record": "The policy memorandum cites a district population estimate. [E1]",
+        "dispute": "The department asserts low representation across services without supplying the underlying tables. [E2]",
+        "gap": "Service-specific representation and disadvantage data are missing [E1] [E2]."
+      },
+      "researcher": {
+        "issue": "Does the record justify both the proposed distinction and its particular design [A1] [E2]?",
+        "authority": "The State must justify the basis and design of sub-classification with measurable evidence of disadvantage and representation in public services, subject to judicial review. [A1]",
+        "check": "Check the relevant majority holdings and the scope of the proposed service categories [A1]."
+      },
+      "advocate": {
+        "primary": "Request disaggregated service data and the method linking evidence to design [E2] [A1].",
+        "alternative": "If a study exists, test sampling, coverage and whether its findings support the chosen measure [E2].",
+        "risk": "A district estimate may not reflect statewide service representation [E1] [A1]."
+      },
+      "opponent": {
+        "challenge": "The underlying data may exist outside the short memorandum [E2].",
+        "question": "What service groups, time periods and denominators were used [E2]?",
+        "reply": "Ask for anonymized aggregate tables and the analysis used when the policy was framed [E2]."
+      },
+      "reviewer": {
+        "correction": "Missing tables in a packet do not prove the State has none [E2].",
+        "next_step": "Compare the policy scope with the study population and flag unsupported extrapolation [E1] [E2].",
+        "lesson": "Test the factual premise and the fit of the chosen response separately [A1]."
+      }
+    }
+  }
+]
