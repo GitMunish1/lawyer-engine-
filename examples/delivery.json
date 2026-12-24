@@ -1,0 +1,10 @@
+{
+  "question": "We represent the supplier. Does the file establish delivery of all 40 cartons? Prepare for a client conference.",
+  "jurisdiction": "Punjab, India",
+  "as_of": "2026-06-15",
+  "sources": [
+    {"id":"E1","location":"Invoice, page 1","text":"On 3 June the supplier invoiced the buyer for 40 cartons."},
+    {"id":"E2","location":"Delivery receipt, page 1","text":"The buyer signed for 30 cartons on 5 June. The space for a second delivery is blank."},
+    {"id":"E3","location":"Driver message, 6 June","text":"I left the remaining 10 at the side gate. Nobody signed."}
+  ]
+}

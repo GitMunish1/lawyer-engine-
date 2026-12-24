@@ -1,0 +1,26 @@
+{
+  "analyst": {
+    "record": "The invoice lists 40 cartons, but the signed receipt records only 30 [E1] [E2].",
+    "dispute": "The driver reports leaving ten more at a side gate without a signature, so the buyer's receipt of those ten is unconfirmed [E3].",
+    "gap": "Ask for the gate register or a named recipient to corroborate the second drop [E3]."
+  },
+  "researcher": {
+    "issue": "What proof of delivery would matter for the disputed ten in the intended forum, given the unsigned drop [E2] [E3]?",
+    "check": "Obtain the delivery terms and confirm the forum, event year and applicable authorities before assessing the unsigned handoff [E3]."
+  },
+  "advocate": {
+    "primary": "Use the signed receipt to establish a starting quantity of 30 and ask the buyer to reconcile the discrepancy [E1] [E2].",
+    "alternative": "If gate records corroborate the driver, put the additional ten to the buyer separately for confirmation [E3].",
+    "risk": "Asserting all 40 were accepted now could undermine the stronger evidence for 30 [E1] [E2] [E3]."
+  },
+  "opponent": {
+    "challenge": "The invoice records what was billed, and the driver identifies no buyer representative accepting the remaining ten [E1] [E3].",
+    "question": "Who instructed you to use the side gate and who took custody there [E3]?",
+    "reply": "The driver's account offers a lead, but an independent witness or gate log is still needed to test it [E3]."
+  },
+  "reviewer": {
+    "correction": "Do not equate an invoice for 40 with signed receipt of 40, or a blank entry with proof that no other delivery occurred [E1] [E2].",
+    "next_step": "First ask the driver for the exact gate, time and contact, then request matching entry records before revising the quantity claimed [E3].",
+    "lesson": "Separate billing, physical drop-off and acknowledged receipt because each record answers a different question [E1] [E2] [E3]."
+  }
+}

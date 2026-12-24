@@ -2,6 +2,10 @@
 
 This repository adds 256 trainable feed-forward units to [Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base/tree/68c46c4b3498877f3ef123c856ecfde50c39f404). It contains the initialized adapter, a fixed reference to the upstream model, a supervised training script and a local draft generator. The adapter has not undergone legal training. It carries no measured improvement in reasoning, citation accuracy or language coverage.
 
+## Five-role case review
+
+Use the [case review guide](CASE_REVIEW.md) for local evidence intake, strategy and counterargument review, mentor feedback, supervised example preparation and blinded comparisons. Start with the [fictional delivery matter](examples/delivery.json). The workflow checks source IDs and filters supplied authorities by metadata. Source support and legal correctness require an advocate.
+
 ## What changed
 
 | Language decoder blocks (zero-based) | Original width | Effective width |
