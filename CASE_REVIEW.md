@@ -18,9 +18,12 @@ Run the following from the repository root using Python 3.12. These commands wor
 
 ```sh
 python mentor.py intake --input examples/delivery.json --output runs/packet.json
+python mentor.py worksheet --input examples/delivery.json --output runs/answers.json
 python mentor.py examples --input examples/delivery.json --answers examples/delivery.answers.json --output runs/fixture.jsonl
 python -m unittest -v test_mentor test_benchmark
 ```
+
+Intake returns the full set of eligible extracts and review prompts. The worksheet command creates an empty answer sheet for that matter. An advocate can fill it using the prompts and source IDs and pass it to examples via --answers. Keep each source ID in separate brackets, such as [E1] [E2]. If the model fails a pass, the report keeps the pending questions for that role and excludes its rejected response from later prompts.
 
 The examples command constructs five supervised records in the format used by lawyer.py. For each role the prompt contains only the earlier reference answers. Do not use the example to claim measured skill on the same matter.
 

@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from mentor import (MISSING, ROLES, ROOT, make_row, prepare, review, training_rows,
+from mentor import (MISSING, ROLES, ROOT, worksheet, prepare, review, training_rows,
                     unique, validate, write_private)
 
 
@@ -79,6 +79,27 @@ class MentorTest(unittest.TestCase):
         self.assertNotIn('False', str(calls))
         self.assertNotIn('E55', str(out))
         self.assertNotIn('analyst', json.loads(calls[-1]['sources'])['prior'])
+
+        self.assertEqual(set(out['pending']), {'analyst'})
+        self.assertEqual(out['pending']['analyst'], ROLES['analyst'])
+        self.assertEqual(out['matter']['extracts']['E1']['text'], self.case['sources'][0]['text'])
+
+    def test_worksheet(self):
+        p = prepare(self.case)
+        blank = worksheet(p)
+        self.assertEqual(list(blank), list(ROLES))
+        self.assertNotIn('authority', blank['researcher'])
+        self.assertEqual(blank['analyst']['gap'], '')
+        with self.assertRaises(ValueError):
+            training_rows(self.case, blank)
+        self.case['sources'].append(self.law)
+        self.assertIn('authority', worksheet(prepare(self.case))['researcher'])
+
+    def test_fenced_json(self):
+        payloads = iter(['```json\n' + json.dumps(v) + '\n```' for v in self.answers.values()])
+        result = review(self.case, lambda _: next(payloads))
+        self.assertEqual(result['pending'], {})
+        self.assertEqual(result['calls'], 5)
 
     def test_retry(self):
         payloads = iter(['{}'] + [json.dumps(v) for v in self.answers.values()])
