@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/weights/
+/runs/
+/private/
+/data/
+*.safetensors
+*.pt
+*.bin
+*.gguf
+*.pdf
